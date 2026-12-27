@@ -1,0 +1,10 @@
+{
+  "name": "我的图标库",
+  "description": "Keeper 等自用图标",
+  "icons": [
+    {
+      "name": "Keeper",
+      "url": "https://raw.githubusercontent.com/Y-Yy88/quanx-icons/main/keeper.png"
+    }
+  ]
+}

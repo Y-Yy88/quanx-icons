@@ -1,10 +1,154 @@
 {
   "name": "我的图标库",
-  "description": "Keeper 等自用图标",
+  "description": "Keeper、微信、抖音等自用图标",
   "icons": [
     {
+      "name": "策略选择",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/QX/Quantumult_X_1.png"
+    },
+    {
+      "name": "抖音",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/TikTok_1.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/YouTube.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png"
+    },
+    {
+      "name": "Twitter",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/ChatGPT/ChatGPT4.png"
+    },
+    {
+      "name": "Gemini",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/AI.png"
+    },
+    {
+      "name": "Grok",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/grok.png"
+    },
+    {
+      "name": "Muse",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/04ProxySoft/Muse.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Facebook.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Spotify.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Instagram.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix_Letter.png"
+    },
+    {
+      "name": "Disney",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Disney+.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/TikTok_1.png"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/wechat.png"
+    },
+    {
+      "name": "Emby",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Emby.png"
+    },
+    {
+      "name": "Github",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png"
+    },
+    {
       "name": "Keeper",
-      "url": "https://cdn.jsdelivr.net/gh/Y-Yy88/quanx-icons@main/keeper.png"
+      "url": "https://raw.githubusercontent.com/Y-Yy88/quanx-icons/main/keeper.png"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netease_Music.png"
+    },
+    {
+      "name": "微软服务",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png"
+    },
+    {
+      "name": "系统更新",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple_Update.png"
+    },
+    {
+      "name": "港台番剧",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png"
+    },
+    {
+      "name": "国际代理",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Airport.png"
+    },
+    {
+      "name": "全球加速",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png"
+    },
+    {
+      "name": "延迟最低",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Download.png"
+    },
+    {
+      "name": "负载均衡",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/SSID.png"
+    },
+    {
+      "name": "直连模式",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Proxy.png"
+    },
+    {
+      "name": "拦截模式",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Reject.png"
+    },
+    {
+      "name": "香港节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png"
+    },
+    {
+      "name": "台湾节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png"
+    },
+    {
+      "name": "日本节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png"
+    },
+    {
+      "name": "韩国节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png"
+    },
+    {
+      "name": "狮城节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png"
+    },
+    {
+      "name": "美国节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png"
+    },
+    {
+      "name": "全部节点",
+      "url": "https://raw.githubusercontent.com/chxm1023/Script_X/main/icon/QX/Quantumult_X_1.png"
     }
   ]
 }
